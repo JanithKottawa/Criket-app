@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "460981610821",
+    "project_id": "cricket02-10-25",
+    "storage_bucket": "cricket02-10-25.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:460981610821:android:bd40d0a542b8f8b446b62c",
+        "android_client_info": {
+          "package_name": "com.example.cricket_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1XzHG2079ItagFpOfvdtji9HVCxA6bhQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
